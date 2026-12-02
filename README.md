@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂安迪云(AnDy)**
 >
-> [访问官网](https://eoht.net/serve/airport/andy) · [查看套餐与优惠码](https://eoht.net/serve/airport/andy#andy-vpn-plans) · [查看续费与流量重置](https://eoht.net/serve/airport/andy#andy-renewal-and-traffic-reset) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/andy" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/andy#andy-vpn-plans) · [查看续费与流量重置](https://eoht.net/serve/airport/andy#andy-renewal-and-traffic-reset) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付-50G 为 ¥30/年、50GB/月；按月付款可选 ¥5/月、100GB/月。
 > - **使用方式**：VLESS 通用订阅，各档设备数与速率限制不同；另有 ¥100、1000GB 的不限时总流量包，用完为止。
